@@ -211,7 +211,7 @@ export const tr: Dictionary = {
         button: "2BMTRADE'i Aç"
       },
       meta: "© 2026 2BMTRADE · v0.4 · Binance bağlı değildir",
-      links: { github: "GitHub", security: "security@hackathon.mertgungor.me", disclosure: "Güvenlik bildirimi" }
+      links: { github: "GitHub", disclosure: "Güvenlik bildirimi" }
     }
   },
   connect: {

@@ -210,7 +210,7 @@ export const en = {
         button: "Launch 2BMTRADE"
       },
       meta: "© 2026 2BMTRADE · v0.4 · not made by Binance",
-      links: { github: "GitHub", security: "security@hackathon.mertgungor.me", disclosure: "Security disclosure" }
+      links: { github: "GitHub", disclosure: "Security disclosure" }
     }
   },
   // ---- Connect page ----
